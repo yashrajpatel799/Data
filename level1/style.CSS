@@ -1,0 +1,136 @@
+h1 {
+    color : rgb(3, 3, 3);
+}
+p{
+    color:green;
+}
+button{
+    color:rgb(184, 25, 49);
+    background-color: black;
+}
+body{
+    background-color:greenyellow;
+ 
+}
+#headingOne {
+    color: chocolate;
+}
+#headingthree {
+    color: whitesmoke;
+}
+#headingtwo {
+    color:magenta;
+}
+.myclass {
+    color:rgb(56, 99, 201);
+}
+div {
+    background-color: pink;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+h1 {
+    text-align: center;
+    text-decoration: overline;
+    text-decoration-color: pink;
+}
+h2 {
+    text-decoration: blue underline;
+    /* text-decoration-color: brown; */
+    text-align: center;
+}
+p {
+    text-align: center;
+    
+}
+a {
+    text-decoration: none;
+}
+
+#h1{
+    font-weight: normal;
+}
+#h2{
+    font-weight: bold;
+}
+#h3{
+    font-weight: lighter;
+}
+#h4{
+    font-weight: 100;
+}
+#one{
+    font-family: cursive;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+*{
+    font-family: the 'Times New Roman', Times, serif;
+}
+
+
+#one{
+    font-size: 25px;
+    line-height: normal;
+    text-transform: uppercase;
+}
+#three {
+    font-size: 10px;
+}
+
+#heading{
+    text-transform: capitalize;
+    text-align: center;
+      text-decoration:wavy ;
+    text-decoration-color: rgb(36, 150, 82);
+    font-size: xx-large;
+    color: blue;
+
+  
+}
+body{
+    background-color: aquamarine;
+}
+#outer{
+    font-size: 25px;
+}
+#inner{
+    font-size: 10px;
+}

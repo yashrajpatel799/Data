@@ -1,0 +1,61 @@
+*{
+    margin:0%;
+    padding:0%; 
+    background-color: rgb(68, 9, 231);
+}
+
+div{
+    color: white;
+    height: 60px;
+    background-color:rgba(0, 0, 0, 0.852);
+    border-color: azure;
+    border-style: solid;
+    margin: 5px;
+    text-decoration:none ;
+}
+
+button{
+  background-color:#f08804;
+  color:white;
+  margin: 1px 2px  4px 2px;
+  border-color: #f08804;
+}
+
+#search{
+    background-color: white;
+}
+
+#amazon {
+    color:#f08804;
+background-color: black;
+margin-left: 2px;
+margin-right:50px;
+text-decoration: 25px;
+margin-top: 2px;
+}
+#account{
+    text-decoration: 25px;
+    margin-right: 50px;
+    background-color: black;
+    color:white;
+}
+#mycart{
+    text-decoration: 25px;
+    margin-right: 50px;
+    background-color: black;
+    color:white;
+}
+#contract{
+    text-decoration: 25px;
+    margin-right: 50px;
+    background-color: black;
+    color:white;
+}
+
+
+#content {
+    height: 250px;
+    width: 250px;  
+    background-color: pink;
+    display:inline-block;
+}

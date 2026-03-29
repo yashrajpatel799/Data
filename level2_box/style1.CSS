@@ -1,0 +1,46 @@
+div {
+    height: 100px;
+    width: 100px;
+    display: inline-block;
+    margin: 25px;
+    padding: 25px;
+
+}
+#box {
+    /* visibility: hidden;
+    display : none; */
+    background-color: rgba(red, green,blue, 0.75);
+}
+#shades {
+     height: 100px;
+    width: 100px;
+    display: inline;
+    margin: 20px;
+    padding: 25px;
+
+}
+#box1 {
+    background-color: rgba(0,0,225,0.25);
+}
+#box2 {
+    background-color: rgba(0,0,225,0.5);
+}
+#box3 {
+    background-color: rgba(0,0,225,1);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

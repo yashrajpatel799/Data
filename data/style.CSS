@@ -1,0 +1,11 @@
+div{
+    height: 100px;
+    width: 100px;
+    color: yellow;
+    background-color: black;
+    background-image:url(mountain_photo.png);
+    background-size: cover;
+    text-align: right;
+    position: fixed;
+    right: 0px;
+}

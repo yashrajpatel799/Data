@@ -1,0 +1,59 @@
+ul{
+
+    background-color: pink;
+    display: flex;
+    
+    justify-content: space-evenly;
+    
+}
+
+a{
+    text-decoration: none;
+    color: red;
+}
+
+li {
+    list-style-type: none;
+    display: inline;
+    /* background-color:white;*/
+}
+
+.outer{
+    height: 400px;
+    width: 400px;
+    background-color: cornflowerblue;
+    display: flex;
+    justify-content: center;
+    align-items: centeroli;
+ }
+
+.inner{
+    height: 100px;
+    width: 100px;
+    background-color: rgb(162, 50, 128);
+}
+
+
+div{
+    height: 200px;
+    width: 200px;
+    background-color: chocolate;
+}
+ @media (min-width : 300px){
+div{
+    background-color: aqua;
+}
+}
+ @media (min-width :300px)and(max-width : 400px){
+
+div{
+    background-color: pink;
+}
+}
+
+ @media (min-width :600px){
+
+div{
+    background-color: red;
+}
+}

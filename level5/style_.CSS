@@ -1,0 +1,17 @@
+.loader{
+    height: 100px;
+    width: 100px;
+    border: 20px black solid;
+    border-top: 20px aqua solid;
+    border-radius: 50%;
+    animation: loadAnimation  1s steps(16) 0s infinite normal;
+} 
+@keyframes loadAnimation {
+    from{
+        transform: rotate(0deg);
+    }
+    to{
+        transform: rotate(360deg);
+    }
+    
+}

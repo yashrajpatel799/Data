@@ -1,0 +1,36 @@
+body{
+    text-align: center;
+}
+
+#continer {
+
+   height: 600px;
+   width: 600px;
+   display:flex;
+   flex-direction:row; 
+   /* row row-revertse,cpoloum,coloum-reverse; */
+   justify-content:center;
+   flex-wrap: wrap ; 
+    align-items:center;
+    /* align-content: flex-end;  */
+} 
+
+div {
+    height: 50px;
+    width: 150px;
+    border: 2px solid black;
+    text-transform: capitalize;
+    display:inline-block;
+    margin:2px;
+}
+#box2{
+    align-self: flex-start;
+}
+
+#box5{
+    align-self: flex-end;
+}
+
+
+
+
